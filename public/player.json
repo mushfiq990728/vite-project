@@ -1,0 +1,110 @@
+[
+  {
+    "name": "Virat Kohli",
+    "country": "India",
+    "role": "Batsman",
+    "batting": "Right-Hand-Bat",
+    "bowling": "Right-Arm Medium",
+    "price": 18000000,
+    "image": "https://i.ibb.co.com/rKT3zTYS/image.png"
+  },
+  {
+    "name": "Babar Azam",
+    "country": "Pakistan",
+    "role": "Batsman",
+    "batting": "Right-Hand-Bat",
+    "bowling": "Right-Arm Off Break",
+    "price": 15000000,
+    "image": "https://i.ibb.co.com/BVBrQ7dL/image.png"
+  },
+  {
+    "name": "David Warner",
+    "country": "Australia",
+    "role": "Opener",
+    "batting": "Left-Hand-Bat",
+    "bowling": "Right-Arm Leg Break",
+    "price": 12000000,
+    "image": "https://i.ibb.co.com/CsX7k5LH/image.png"
+  },
+  {
+    "name": "Ben Stokes",
+    "country": "England",
+    "role": "All-Rounder",
+    "batting": "Left-Hand-Bat",
+    "bowling": "Right-Arm Fast-Medium",
+    "price": 16000000,
+    "image": "https://i.ibb.co.com/jvvKd446/image.png"
+  },
+  {
+    "name": "Kane Williamson",
+    "country": "New Zealand",
+    "role": "Batsman",
+    "batting": "Right-Hand-Bat",
+    "bowling": "Right-Arm Off Break",
+    "price": 14000000,
+    "image": "https://i.ibb.co.com/xKz7TsCV/image.png"
+  },
+  {
+    "name": "Shakib Al Hasan",
+    "country": "Bangladesh",
+    "role": "All-Rounder",
+    "batting": "Left-Hand-Bat",
+    "bowling": "Slow Left-Arm Orthodox",
+    "price": 11000000,
+    "image": "https://i.ibb.co.com/R4vdpLV1/image.png"
+  },
+  {
+    "name": "Rashid Khan",
+    "country": "Afghanistan",
+    "role": "Bowler",
+    "batting": "Right-Hand-Bat",
+    "bowling": "Right-Arm Leg Break",
+    "price": 10000000,
+    "image": "https://i.ibb.co.com/FbrcKB0n/image.png"
+  },
+  {
+    "name": "Quinton de Kock",
+    "country": "South Africa",
+    "role": "Wicket-Keeper",
+    "batting": "Left-Hand-Bat",
+    "bowling": "N/A",
+    "price": 9000000,
+    "image": "https://i.ibb.co.com/VdZRpKG/image.png"
+  },
+  {
+    "name": "Steve Smith",
+    "country": "Australia",
+    "role": "Batsman",
+    "batting": "Right-Hand-Bat",
+    "bowling": "Right-Arm Leg Break",
+    "price": 13000000,
+    "image": "https://i.ibb.co.com/ksRrZwyq/image.png"
+  },
+  {
+    "name": "Hardik Pandya",
+    "country": "India",
+    "role": "All-Rounder",
+    "batting": "Right-Hand-Bat",
+    "bowling": "Right-Arm Fast-Medium",
+    "price": 12500000,
+    "image": "https://i.ibb.co.com/vW46fc3/image.png"
+  },
+  {
+    "name": "Jos Buttler",
+    "country": "England",
+    "role": "Wicket-Keeper",
+    "batting": "Right-Hand-Bat",
+    "bowling": "N/A",
+    "price": 13500000,
+    "image": "https://i.ibb.co.com/KpSWsKHt/image.png"
+  },
+  {
+    "name": "Trent Boult",
+    "country": "New Zealand",
+    "role": "Bowler",
+    "batting": "Right-Hand-Bat",
+    "bowling": "Left-Arm Fast-Medium",
+    "price": 9500000,
+    "image": "https://i.ibb.co.com/JWqxj1qz/image.png"
+  }
+]
